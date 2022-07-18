@@ -1,5 +1,7 @@
 Это система компоновки и удалённого редактирования кода, позволяющая пользователям быстрее освоить экосистему технологического стэка Metarhia. Пользуясь ею, и опираясь на примеры (и шаблоны, которые в какой-то момент будут добавлены) вам будет проще собирать, и кастомизировать под свои задачи, клиентские и серверные частей веб приложений, а также в целом понять инфраструктуру и принципы работы.
 
+## Примерная структура папок
+
 Все вещи относящиеся к фронту находится в папке application/static, так что, дальше я буду писать по отношению к этой папке.
 Сторонние библиотеки мы все подтягиваем с публичных cdn, довольно много разного.
 Построено приблизительно схоже с vue, react, angular роутерами, за тем исключением, что темплэйты просто лежатьт в основном index.html и находятся по id и управляются отдельными контроллерами.
@@ -36,3 +38,18 @@ client/vendors
 
 client/system
 Содержит повсеместно используемые модули, инжектируемые в контроллеры
+
+### Отдельные файлы ответственные за специфическую функциональность
+
+[Диаграммы](https://www.jointjs.com/)
+\application\static\client\controllers\controller_diagram.js
+\application\static\client\editors\flowDiagram.js
+\application\static\client\editors\baseDiagram.js
+
+[Деревья](https://www.jstree.com/)
+\application\static\client\elements\treesManager.js
+\application\static\client\elements\Tree.js
+
+[Редакторы соурс кода](https://codemirror.net/)
+\application\static\client\editors\baseCodeEditor.js
+
