@@ -42,14 +42,17 @@ client/system
 ### Отдельные файлы ответственные за специфическую функциональность
 
 [Диаграммы](https://www.jointjs.com/)
-\application\static\client\controllers\controller_diagram.js
-\application\static\client\editors\flowDiagram.js
-\application\static\client\editors\baseDiagram.js
+
+* \application\static\client\controllers\controller_diagram.js
+* \application\static\client\editors\flowDiagram.js
+* \application\static\client\editors\baseDiagram.js
 
 [Деревья](https://www.jstree.com/)
-\application\static\client\elements\treesManager.js
-\application\static\client\elements\Tree.js
+
+* \application\static\client\elements\treesManager.js
+* \application\static\client\elements\Tree.js
 
 [Редакторы соурс кода](https://codemirror.net/)
-\application\static\client\editors\baseCodeEditor.js
+
+* \application\static\client\editors\baseCodeEditor.js
 
