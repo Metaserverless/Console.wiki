@@ -8,5 +8,8 @@
 
 * [Express](https://expressjs.com/) 
 * [Fastify](https://www.fastify.io/) 
+* [Next.js](https://nextjs.org/)
+* [NuxtJS](https://nuxtjs.org/)
+* [N|Solid](https://nodesource.com/products/nsolid)
 
 Эта страница в процессе написания и вообще есть некоторые сомнения в её необходимости, но, посмотрим: как пойдёт.
